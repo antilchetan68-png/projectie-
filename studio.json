@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "3d-explainer-shorts",
+  "name": "3D Explainer Shorts",
+  "version": "1.2",
+  "description": "\"How a small thing becomes a big thing\": one camera take through a 3D world that is cut open and keeps growing, with one-word captions.",
+  "orientation": "vertical",
+  "resolution": "1080x1920",
+  "length": "about 70 s",
+  "preview": "studio/preview.mp4",
+  "platforms": ["win32", "darwin", "linux"],
+  "gpu": "recommended",
+  "python": "shared",
+  "setup": {
+    "check": "node run.mjs check",
+    "install": "node run.mjs setup",
+    "steps": "node run.mjs setup --steps",
+    "speed": "node run.mjs speed",
+    "example": "node run.mjs example",
+    "shared": {
+      "npm": true,
+      "python": ["requirements.txt"]
+    }
+  },
+  "stages": ["pitch", "script", "voice", "make"],
+  "pitchCount": 10,
+  "voice": ["standin", "recording", "recording-raw", "tts-file"],
+  "slug": "^(?!example$|engine$)[a-z][a-z0-9]*$",
+  "files": {
+    "script": "shorts/{slug}/voice/READ_THIS.txt",
+    "voice": {
+      "recording": "shorts/{slug}/voice/voice{ext}",
+      "recording-raw": "shorts/{slug}/voice/voice_raw{ext}",
+      "tts-file": "shorts/{slug}/voice/voice{ext}"
+    },
+    "voiceFormats": [".mp3", ".wav", ".m4a", ".flac"]
+  },
+  "update": {
+    "keep": ["TOPICS_ALREADY_DONE.md"],
+    "merge": ["src/index.tsx", "src/ActorTest.tsx", ".claude/skills/3d-explainer-shorts/SKILL.md"]
+  },
+  "output": "out/{slug}/{slug}.mp4",
+  "status": "node run.mjs status {slug}",
+  "lessons": "LESSONS.md",
+  "brief": "The short's name is the slug the studio gives you: use it as it is, and start it with node run.mjs new {slug} if src/{slug}/ is not there yet. Pitch exactly ten topics and write them to the pitches file. The script the member edits and reads aloud is shorts/{slug}/voice/READ_THIS.txt (one sentence group per line): after ::wait script, read it again and treat it as final. Voice: when the member chose the stand-in, run node run.mjs standin {slug} (its first use downloads 338 MB: say so in a ::step line before you run it). Otherwise the studio has saved the recording as shorts/{slug}/voice/voice.* (a clean read or a text-to-speech file) or voice_raw.* (a read with retakes): run node run.mjs voice {slug}. If that prints MISSING LINES or LINES THAT DO NOT MATCH THE SCRIPT, stop with ::blocked and name those lines. Then build the timeline and the world, run node run.mjs selfcheck {slug} and node run.mjs stills {slug} --every 1.5 and look at the sheets. For the final render do not run node run.mjs make yourself: hand it to the studio with the ::render marker, as the STUDIO RULES say. The voice that was put into shorts/{slug}/voice/ last is the one make uses."
+}
