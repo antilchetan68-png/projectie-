@@ -1,0 +1,138 @@
+{
+ "total": 42.42,
+ "sound": [
+  {
+   "t": 0.12,
+   "kind": "whoosh",
+   "gain": -11,
+   "dur": 1.2
+  },
+  {
+   "t": 4.84,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 4.94,
+   "kind": "swish",
+   "gain": -13
+  },
+  {
+   "t": 11.72,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 12.02,
+   "kind": "bubbles",
+   "gain": -15,
+   "dur": 1.6
+  },
+  {
+   "t": 16.37,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 16.419999999999998,
+   "kind": "riser",
+   "gain": -12,
+   "dur": 1.8
+  },
+  {
+   "t": 21.5,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 21.6,
+   "kind": "gust",
+   "gain": -13,
+   "dur": 2.2
+  },
+  {
+   "t": 35.02,
+   "kind": "boom",
+   "gain": -10,
+   "dur": 2.2,
+   "f": 55
+  },
+  {
+   "t": 35.12,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 39.09,
+   "kind": "whoosh",
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "t": 39.34,
+   "kind": "chime",
+   "gain": -12
+  }
+ ],
+ "music": {
+  "bpm": 76,
+  "chords": [
+   [
+    57,
+    61,
+    64,
+    68
+   ],
+   [
+    53,
+    57,
+    60,
+    65
+   ],
+   [
+    50,
+    54,
+    57,
+    62
+   ],
+   [
+    55,
+    59,
+    62,
+    67
+   ]
+  ],
+  "roots": [
+   33,
+   29,
+   26,
+   31
+  ],
+  "timbre": "marimba",
+  "under": -22,
+  "lift": 4
+ },
+ "cues": {
+  "start": 0,
+  "hook": 0.38,
+  "falls": 3.18,
+  "greenland": 5.04,
+  "arctic": 6.66,
+  "drifts": 7.72,
+  "sinks": 11.82,
+  "pours": 16.52,
+  "river": 17.96,
+  "spill": 21.6,
+  "rivers": 25.4,
+  "sunlight": 27.52,
+  "shipSees": 30.22,
+  "darkness": 35.32,
+  "hidden": 39.34,
+  "end": 40.42
+ }
+}
