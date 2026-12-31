@@ -1,7 +1,0 @@
-node_modules/
-.venv/
-out/
-__pycache__/
-*.pyc
-_update/
-_backup/
